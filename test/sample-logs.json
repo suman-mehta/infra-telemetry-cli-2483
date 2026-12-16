@@ -1,0 +1,18 @@
+[
+  {
+    "level": "info",
+    "service": "auth"
+  },
+  {
+    "level": "error",
+    "service": "payment"
+  },
+  {
+    "level": "info",
+    "service": "auth"
+  },
+  {
+    "level": "warn",
+    "service": "billing"
+  }
+]

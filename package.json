@@ -1,0 +1,22 @@
+{
+  "name": "infra-telemetry-cli",
+  "version": "1.0.0",
+  "description": "CLI for cloud DevOps infrastructure log monitoring and telemetry dashboard",
+  "type": "module",
+  "bin": {
+    "infra-telemetry": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "developer-tools",
+    "automation",
+    "cli",
+    "nodejs",
+    "cloud",
+    "devops",
+    "telemetry"
+  ],
+  "license": "MIT"
+}
